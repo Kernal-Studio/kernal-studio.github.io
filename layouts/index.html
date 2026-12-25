@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{- /* Texts: front matter of content/<lang>/_index.md. */ -}}
+{{ $p := .Params }}
+<section class="hero wrap">
+  <p class="kicker">{{ $p.hero.kicker }}</p>
+  <h1>{{ $p.hero.title | safeHTML }}</h1>
+  <p class="lead">{{ $p.hero.lead | .RenderString }}</p>
+  <p class="hero-cta">
+    <a class="btn btn-primary" href="{{ (site.GetPage "/install").RelPermalink }}">{{ T "download" }}</a>
+    <a class="btn" href="{{ (site.GetPage "/docs/kernal-studio").RelPermalink }}">{{ T "manual" }}</a>
+  </p>
+  <p class="hero-note">{{ $p.hero.note }}</p>
+  {{ partial "shot.html" (dict "name" $p.hero.shot "caption" $p.hero.caption) }}
+</section>
+
+<section class="wrap">
+  <h2>{{ $p.cards.title }}</h2>
+  <div class="grid">
+    {{ range $p.cards.items }}
+    <a class="card" href="{{ (site.GetPage .page).RelPermalink }}{{ with .anchor }}#{{ . }}{{ end }}">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text | $.RenderString }}</p>
+    </a>
+    {{ end }}
+  </div>
+</section>
+
+{{ range $p.highlights }}
+<section class="wrap feature with-shot">
+  <div class="feature-text">
+    <h2>{{ .title }}</h2>
+    {{ .text | $.RenderString (dict "display" "block") }}
+    <p class="more"><a href="{{ (site.GetPage .page).RelPermalink }}#{{ .anchor }}">{{ .link }} →</a></p>
+  </div>
+  {{ partial "shot.html" (dict "name" .shot "caption" .caption) }}
+</section>
+{{ end }}
+
+<section class="wrap">
+  <h2>{{ $p.machines.title }}</h2>
+  <dl class="facts">
+    {{ range $p.machines.items }}<div><dt>{{ .name }}</dt><dd>{{ .text }}</dd></div>
+    {{ end }}
+  </dl>
+</section>
+
+<section class="wrap">
+  <aside class="notice">
+    <h2>{{ $p.notice.title }}</h2>
+    {{ $p.notice.text | .RenderString (dict "display" "block") }}
+  </aside>
+</section>
+{{ end }}

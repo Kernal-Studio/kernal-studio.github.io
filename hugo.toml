@@ -1,0 +1,38 @@
+baseURL = "https://kernal-studio.github.io/"
+title = "Kernal Studio"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "robotsTXT"]
+defaultContentLanguage = "en"
+
+# A language: a block here, content/<lang>/ (same file names, `slug` for the address) and
+# i18n/<lang>.toml. The menu comes from the pages; the manual, written by
+# docs/scripts/site.sh, is the only entry given here.
+
+[params]
+  repo = "https://github.com/Kernal-Studio"
+  project = "https://github.com/Kernal-Studio/kernal-studio"
+
+[languages.en]
+  label = "English"
+  locale = "en"
+  weight = 1
+  contentDir = "content/en"
+[[languages.en.menus.main]]
+  name = "Manual"
+  pageRef = "/docs/kernal-studio"
+  weight = 40
+
+[languages.fr]
+  label = "Français"
+  locale = "fr"
+  weight = 2
+  contentDir = "content/fr"
+[[languages.fr.menus.main]]
+  name = "Manuel"
+  pageRef = "/docs/kernal-studio"
+  weight = 40
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  noClasses = false  # colours in static/css/style.css

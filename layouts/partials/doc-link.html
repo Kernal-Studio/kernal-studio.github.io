@@ -1,0 +1,10 @@
+{{- /* Address of a chapter of the manual: "debugger" or "debugger#watches". */ -}}
+{{- $parts := split . "#" -}}
+{{- $link := "" -}}
+{{- with site.GetPage (printf "/docs/kernal-studio/%s" (index $parts 0)) -}}
+{{- $link = .RelPermalink -}}
+{{- else -}}
+{{- errorf "no chapter %s in the manual" . -}}
+{{- end -}}
+{{- if gt (len $parts) 1 }}{{ $link = printf "%s#%s" $link (index $parts 1) }}{{ end -}}
+{{- return $link -}}

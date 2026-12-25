@@ -1,0 +1,12 @@
+{{ $page := . }}
+<nav class="manual-nav" aria-label="{{ .Parent.Title }}">
+  <a class="manual-title" href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>
+  <ul>
+    {{ range .Parent.RegularPages.ByWeight }}
+    <li>
+      <a href="{{ .RelPermalink }}" {{ if eq . $page }}class="active" aria-current="page"{{ end }}>{{ .Title }}</a>
+      {{ if eq . $page }}{{ .TableOfContents }}{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</nav>

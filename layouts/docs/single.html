@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="manual wrap">
+  {{ partial "manual-nav.html" . }}
+  <article class="manual-page">
+    <h1 id="{{ .File.ContentBaseName }}">{{ .Title }}</h1>
+    {{ .Content }}
+    <nav class="manual-steps">
+      {{ $pages := .Parent.RegularPages.ByWeight }}
+      {{ with $pages.Next . }}<a class="prev" rel="prev" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+      {{ with $pages.Prev . }}<a class="next" rel="next" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </nav>
+    {{ with .Params.credit }}<p class="manual-credit">{{ . }}</p>{{ end }}
+  </article>
+</div>
+{{ end }}

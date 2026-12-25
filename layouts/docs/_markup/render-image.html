@@ -1,0 +1,9 @@
+{{- /* Figures of the manuals: captures at twice the size of the screen, shown at half of it. */ -}}
+{{- $file := path.Base .Destination -}}
+{{- $image := .PageInner.Parent.Resources.Get (printf "images/%s" $file) -}}
+{{- if not $image }}{{ errorf "%s: no figure %s" .PageInner.Path $file }}{{ end -}}
+<figure class="capture">
+  <a href="{{ $image.RelPermalink }}"><img src="{{ $image.RelPermalink }}" width="{{ div $image.Width 2 }}" height="{{ div $image.Height 2 }}" alt="{{ .PlainText }}" loading="lazy"></a>
+  <figcaption>{{ .Text }}</figcaption>
+</figure>
+{{- /**/ -}}

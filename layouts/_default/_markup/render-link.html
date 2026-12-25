@@ -1,0 +1,13 @@
+{{- /* [text](/emulator/#limits): the page of that file, at its address in the language. */ -}}
+{{- $link := .Destination -}}
+{{- if and (hasPrefix $link "/") (not (hasPrefix $link "//")) -}}
+{{- $parts := split $link "#" -}}
+{{- with site.GetPage (strings.TrimSuffix "/" (index $parts 0)) -}}
+{{- $link = .RelPermalink -}}
+{{- else -}}
+{{- errorf "%s: no page %s" $.PageInner.Path $.Destination -}}
+{{- end -}}
+{{- if gt (len $parts) 1 }}{{ $link = printf "%s#%s" $link (index $parts 1) }}{{ end -}}
+{{- end -}}
+<a href="{{ $link | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}

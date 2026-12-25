@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{- /* Page of features: links to its sections, then texts beside pictures. */ -}}
+<article class="tour wrap">
+  <header class="tour-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lead }}<p class="lead">{{ . | $.RenderString }}</p>{{ end }}
+    <nav class="chips" aria-label="{{ T "onThisPage" }}">
+      {{ with .Fragments.Headings }}{{ range (index . 0).Headings }}<a href="#{{ .ID }}">{{ .Title | safeHTML }}</a>{{ end }}{{ end }}
+    </nav>
+  </header>
+  {{ .Content }}
+</article>
+{{ end }}

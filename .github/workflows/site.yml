@@ -1,0 +1,75 @@
+# Builds the site and publishes it on https://kernal-studio.github.io/. The manual is not in
+# this repository: its pages are written here from the sources of Kernal-Studio/docs. Run each
+# night too, to follow the manual; "Run workflow" publishes at once.
+name: Site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+
+env:
+  HUGO: 0.172.3
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      KERNAL_STUDIO: ${{ github.workspace }}/kernal-studio
+      SITE: ${{ github.workspace }}/site
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: site
+      - uses: actions/checkout@v7
+        with:
+          repository: Kernal-Studio/docs
+          path: docs
+      - uses: actions/checkout@v7
+        with:
+          repository: Kernal-Studio/kernal-studio
+          ref: develop
+          path: kernal-studio
+      - name: Install Hugo
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/hugo.deb" \
+            "https://github.com/gohugoio/hugo/releases/download/v$HUGO/hugo_${HUGO}_linux-amd64.deb"
+          sudo dpkg -i "$RUNNER_TEMP/hugo.deb"
+      - name: Update Rust
+        run: |
+          rustup update stable --no-self-update
+          rustup default stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: kernal-studio
+      - name: Write the pages of the manual
+        run: docs/scripts/site.sh
+      - name: Build the site
+        run: hugo --source site --destination "$GITHUB_WORKSPACE/public" --panicOnWarning
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  publish:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

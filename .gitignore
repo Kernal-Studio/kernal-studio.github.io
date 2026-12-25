@@ -1,0 +1,6 @@
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Written by docs/scripts/site.sh
+content/*/docs/
