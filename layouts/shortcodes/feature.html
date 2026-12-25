@@ -7,5 +7,5 @@
 <p class="more"><a href="{{ partial "doc-link.html" . }}">{{ T "more" }} →</a></p>
 {{ end }}
 </div>
-{{ with .Get "shot" }}{{ partial "shot.html" (dict "name" . "caption" ($.Get "caption")) }}{{ end }}
+{{ with .Get "shot" }}{{ partial "shot.html" (dict "name" . "caption" ($.Get "caption") "max" 440) }}{{ end }}
 </section>

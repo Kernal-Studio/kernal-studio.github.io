@@ -10,7 +10,7 @@
     <a class="btn" href="{{ (site.GetPage "/docs/kernal-studio").RelPermalink }}">{{ T "manual" }}</a>
   </p>
   <p class="hero-note">{{ $p.hero.note }}</p>
-  {{ partial "shot.html" (dict "name" $p.hero.shot "caption" $p.hero.caption) }}
+  {{ partial "shot.html" (dict "name" $p.hero.shot "caption" $p.hero.caption "first" true) }}
 </section>
 
 <section class="wrap">
@@ -32,7 +32,7 @@
     {{ .text | $.RenderString (dict "display" "block") }}
     <p class="more"><a href="{{ (site.GetPage .page).RelPermalink }}#{{ .anchor }}">{{ .link }} →</a></p>
   </div>
-  {{ partial "shot.html" (dict "name" .shot "caption" .caption) }}
+  {{ partial "shot.html" (dict "name" .shot "caption" .caption "max" 440) }}
 </section>
 {{ end }}
 

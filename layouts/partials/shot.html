@@ -1,7 +1,10 @@
-{{- /* A picture of the manual, in the language of the page: dict "name" "caption". */ -}}
+{{- /* A picture of the manual, in the language of the page: dict "name" "caption", and "max" = greatest height,
+     "first" = seen at once. The size is given so that the page does not move while it loads. */ -}}
 {{- $manual := site.GetPage "/docs/kernal-studio" -}}
 {{- with $manual.Resources.Get (printf "images/%s.png" .name) -}}
-<figure class="capture"><a href="{{ .RelPermalink }}"><img src="{{ .RelPermalink }}" width="{{ div .Width 2 }}" height="{{ div .Height 2 }}" alt="{{ $.caption }}" loading="lazy"></a><figcaption>{{ $.caption }}</figcaption></figure>
+{{- $w := div .Width 2 }}{{ $h := div .Height 2 -}}
+{{- with $.max }}{{ if gt $h . }}{{ $w = div (mul $w .) $h }}{{ $h = . }}{{ end }}{{ end -}}
+<figure class="capture"><a href="{{ .RelPermalink }}"><img src="{{ .RelPermalink }}" width="{{ $w }}" height="{{ $h }}" alt="{{ $.caption }}"{{ if not $.first }} loading="lazy"{{ end }}></a><figcaption>{{ $.caption }}</figcaption></figure>
 {{- else -}}
 {{- errorf "no picture %s in the manual (%s): run docs/scripts/site.sh" .name site.Language.Name -}}
 {{- end -}}
