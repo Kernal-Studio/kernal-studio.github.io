@@ -14,7 +14,7 @@ menu: { main: { weight: 10 } }
 - **Un nouveau projet**, en assembleur ou en BASIC, commence par un petit programme prêt à tourner. N’importe quel dossier existant s’ouvre aussi.
 - **Ses paramètres** le suivent : machine, assembleur, PAL ou NTSC, modèle de SID, lecteur de disquette.
 - **Les fichiers** se créent, se renomment, se déplacent et se suppriment dans leur panneau. Un déplacement corrige les imports des sources assembleur.
-- **Tout revient** au lancement suivant : onglets, vues découpées, curseurs, blocs repliés.
+- **Tout revient** au lancement suivant : onglets, vues découpées, curseurs, blocs repliés. Même les modifications non enregistrées, après un plantage.
 {{% /feature %}}
 
 {{% feature shot="hover-help" caption="L’aide d’une instruction" doc="editor" %}}
@@ -24,13 +24,14 @@ menu: { main: { weight: 10 } }
 - **L’aide au survol** : ce que fait une instruction, ses indicateurs, ses modes, ses octets et ses cycles.
 - **L’accès à la définition** d’une étiquette, d’une constante, d’une macro ou d’une ligne BASIC, et le retour.
 - **Rechercher et remplacer** dans le fichier ou dans le projet, avec un aperçu.
+- **Complétion** des instructions, des mots-clés BASIC et des noms de tout le projet.
 - **Vue découpée**, repli du code, indentation automatique.
 {{% /feature %}}
 
 {{% feature shot="build-errors" caption="Un symbole inconnu, trouvé par l’assembleur" doc="building" %}}
 ## Compilation {#building}
 
-- **F5** compile et exécute, F7 compile seulement. Un clic sur une erreur mène à sa ligne.
+- **F5** compile et exécute, F7 compile seulement. Les erreurs et les avertissements sont soulignés dans l’éditeur, avec le message sous la souris.
 - **[KernalKompiler](/kernalkompiler/)**, l’assembleur, est inclus. Kick Assembler reste possible pour les projets qui demandent des macros, des boucles et des scripts.
 - **Le BASIC est vérifié** avant l’exécution : syntaxe, types, lignes manquantes, et pièges comme un mot-clé caché dans le nom d’une variable.
 - **Disquette, cassette ou cartouche** : la compilation peut aussi créer le D64, le TAP ou, pour le C64, le CRT à distribuer.
@@ -52,8 +53,8 @@ menu: { main: { weight: 10 } }
 
 - **Sprites** en haute résolution ou multicolores, avec un aperçu animé.
 - **Fontes** de 1 à 256 caractères, dessinées à partir de rien ou des caractères du C64, avec l’aperçu d’un texte au choix.
-- **Images haute résolution** de 320 × 200, avec ligne, rectangle, ellipse, remplissage, tramage, et un choix quand une cellule recevrait une troisième couleur.
-- **Imports** depuis PNG, fichiers binaires, `.64c`, Art Studio et Doodle.
+- **Images** en haute résolution ou multicolores, avec ligne, rectangle, ellipse, remplissage, tramage, et un choix quand une cellule recevrait trop de couleurs.
+- **Imports** depuis PNG, fichiers binaires, `.64c`, Art Studio, Doodle et Koala Painter.
 - **Exports** en source assembleur et en données binaires, à chaque enregistrement si voulu.
 {{% /feature %}}
 
@@ -94,9 +95,6 @@ menu: { main: { weight: 10 } }
 {{% feature %}}
 ## Ce qui manque {#limits}
 
-- **Éditeur de code** : pas de complétion automatique.
-- **Éditeur de bitmaps** : pas d’images multicolores.
-- **Éditeurs de sprites, de fontes et de musique** : annuler, mais pas rétablir.
 - **Git** : pas de récupération (pull) ni de fusion.
 - **Émulateur** : voir [ses limites](/emulator/#limits).
 {{% /feature %}}

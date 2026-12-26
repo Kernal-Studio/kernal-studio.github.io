@@ -38,7 +38,7 @@ Ce qui est écrit est ce qui se retrouve en mémoire, octet pour octet.
 
 ## Des erreurs claires {#errors}
 
-Une erreur dit ce qui ne va pas et où ; un clic mène à la ligne. Une valeur trop grande pour son instruction est signalée, jamais tronquée en silence. S’il reste une seule erreur, aucun programme n’est produit.
+Une erreur dit ce qui ne va pas et où, et elle est soulignée dans l’éditeur. Une valeur trop grande pour son instruction est signalée, jamais tronquée en silence. S’il reste une seule erreur, aucun programme n’est produit.
 
 ## Et Kick Assembler ? {#kick-assembler}
 

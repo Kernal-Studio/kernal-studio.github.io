@@ -13,7 +13,7 @@ menu: { main: { weight: 10 } }
 - **A new project**, in assembly or BASIC, starts with a small program ready to run. Any existing folder can be opened too.
 - **Its settings** follow it: machine, assembler, PAL or NTSC, SID model, disk drive.
 - **Files** are created, renamed, moved and deleted in their panel. Moving one corrects the imports of the assembler sources.
-- **Everything comes back** at the next start: tabs, split views, cursors, folded blocks.
+- **Everything comes back** at the next start: tabs, split views, cursors, folded blocks. Even unsaved changes, after a crash.
 {{% /feature %}}
 
 {{% feature shot="hover-help" caption="Help on an instruction" doc="editor" %}}
@@ -23,13 +23,14 @@ menu: { main: { weight: 10 } }
 - **Help on hover**: what an instruction does, its flags, its modes, its bytes and cycles.
 - **Go to the definition** of a label, a constant, a macro or a BASIC line, and come back.
 - **Find and replace** in the file or in the project, with a preview.
+- **Completion** of instructions, BASIC keywords and the names of the whole project.
 - **Split view**, folding, automatic indentation.
 {{% /feature %}}
 
 {{% feature shot="build-errors" caption="An unknown symbol, found by the assembler" doc="building" %}}
 ## Building {#building}
 
-- **F5** builds and runs, F7 only builds. A click on an error goes to its line.
+- **F5** builds and runs, F7 only builds. Errors and warnings are underlined in the editor, with the message under the mouse.
 - **[KernalKompiler](/kernalkompiler/)**, the assembler, is included. Kick Assembler can be used for projects that need macros, loops and scripts.
 - **BASIC is checked** before it runs: syntax, types, missing lines, and traps such as a keyword hidden in the name of a variable.
 - **Disk, tape or cartridge**: the build can also make the D64, the TAP or, for the C64, the CRT to distribute.
@@ -51,8 +52,8 @@ menu: { main: { weight: 10 } }
 
 - **Sprites**, high resolution or multicolour, with an animated preview.
 - **Fonts** of 1 to 256 characters, drawn from nothing or from the characters of the C64, with a preview of your own text.
-- **High-resolution pictures** of 320 × 200, with line, rectangle, ellipse, fill, dithering, and a choice when a cell would get a third colour.
-- **Imports** from PNG, binary files, `.64c`, Art Studio and Doodle.
+- **Pictures**, high resolution or multicolour, with line, rectangle, ellipse, fill, dithering, and a choice when a cell would get too many colours.
+- **Imports** from PNG, binary files, `.64c`, Art Studio, Doodle and Koala Painter.
 - **Exports** as assembly source and binary data, at each save if wanted.
 {{% /feature %}}
 
@@ -93,9 +94,6 @@ menu: { main: { weight: 10 } }
 {{% feature %}}
 ## What is missing {#limits}
 
-- **Code editor**: no automatic completion.
-- **Bitmap editor**: no multicolour pictures.
-- **Sprite, font and music editors**: undo, but no redo.
 - **Git**: no pull or merge.
 - **Emulator**: see [its limits](/emulator/#limits).
 {{% /feature %}}

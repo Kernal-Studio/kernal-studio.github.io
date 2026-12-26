@@ -16,6 +16,8 @@ menu: { main: { weight: 20 } }
 - **Plus/4** : BASIC 3.5, 64 Ko, programmes intégrés.
 
 Le SID est un 6581 ou un 8580, le VIC-II celui des premiers C64 ou du C64C. Le mode accéléré va aussi vite que l’ordinateur le permet.
+
+L’écran peut occuper tout le moniteur, avec un **effet CRT** au besoin : lignes de balayage, courbure et bavure des couleurs, le tout réglable.
 {{% /feature %}}
 
 {{% feature shot="drive-menu" caption="Les commandes du lecteur de disquette" doc="media" %}}
