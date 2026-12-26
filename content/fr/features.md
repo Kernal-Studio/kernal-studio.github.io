@@ -96,7 +96,6 @@ menu: { main: { weight: 10 } }
 
 - **Éditeur de code** : pas de complétion automatique.
 - **Éditeur de bitmaps** : pas d’images multicolores.
-- **Éditeurs de sprites, de fontes et de musique** : annuler, mais pas rétablir.
 - **Git** : pas de récupération (pull) ni de fusion.
 - **Émulateur** : voir [ses limites](/emulator/#limits).
 {{% /feature %}}

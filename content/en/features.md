@@ -95,7 +95,6 @@ menu: { main: { weight: 10 } }
 
 - **Code editor**: no automatic completion.
 - **Bitmap editor**: no multicolour pictures.
-- **Sprite, font and music editors**: undo, but no redo.
 - **Git**: no pull or merge.
 - **Emulator**: see [its limits](/emulator/#limits).
 {{% /feature %}}
