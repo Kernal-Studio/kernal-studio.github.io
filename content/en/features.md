@@ -29,7 +29,7 @@ menu: { main: { weight: 10 } }
 {{% feature shot="build-errors" caption="An unknown symbol, found by the assembler" doc="building" %}}
 ## Building {#building}
 
-- **F5** builds and runs, F7 only builds. A click on an error goes to its line.
+- **F5** builds and runs, F7 only builds. Errors and warnings are underlined in the editor, with the message under the mouse.
 - **[KernalKompiler](/kernalkompiler/)**, the assembler, is included. Kick Assembler can be used for projects that need macros, loops and scripts.
 - **BASIC is checked** before it runs: syntax, types, missing lines, and traps such as a keyword hidden in the name of a variable.
 - **Disk, tape or cartridge**: the build can also make the D64, the TAP or, for the C64, the CRT to distribute.

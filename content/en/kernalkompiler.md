@@ -38,7 +38,7 @@ What is written is what ends up in memory, byte for byte.
 
 ## Clear errors {#errors}
 
-An error says what is wrong and where; a click goes to the line. A value too large for its instruction is reported, never cut in silence. If one error remains, no program is produced.
+An error says what is wrong and where, and is underlined in the editor. A value too large for its instruction is reported, never cut in silence. If one error remains, no program is produced.
 
 ## And Kick Assembler? {#kick-assembler}
 
