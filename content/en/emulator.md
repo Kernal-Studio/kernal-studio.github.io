@@ -15,6 +15,8 @@ menu: { main: { weight: 20 } }
 - **Plus/4**: BASIC 3.5, 64 KB, built-in programs.
 
 The SID is a 6581 or an 8580, the VIC-II that of the first C64 or of the C64C. Warp mode runs as fast as the computer allows.
+
+The screen can fill the monitor, with a **CRT effect** if wanted: scanlines, curvature and color bleed, all adjustable.
 {{% /feature %}}
 
 {{% feature shot="drive-menu" caption="The commands of the disk drive" doc="media" %}}

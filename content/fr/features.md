@@ -24,6 +24,7 @@ menu: { main: { weight: 10 } }
 - **L’aide au survol** : ce que fait une instruction, ses indicateurs, ses modes, ses octets et ses cycles.
 - **L’accès à la définition** d’une étiquette, d’une constante, d’une macro ou d’une ligne BASIC, et le retour.
 - **Rechercher et remplacer** dans le fichier ou dans le projet, avec un aperçu.
+- **Complétion** des instructions, des mots-clés BASIC et des noms de tout le projet.
 - **Vue découpée**, repli du code, indentation automatique.
 {{% /feature %}}
 
@@ -52,8 +53,8 @@ menu: { main: { weight: 10 } }
 
 - **Sprites** en haute résolution ou multicolores, avec un aperçu animé.
 - **Fontes** de 1 à 256 caractères, dessinées à partir de rien ou des caractères du C64, avec l’aperçu d’un texte au choix.
-- **Images haute résolution** de 320 × 200, avec ligne, rectangle, ellipse, remplissage, tramage, et un choix quand une cellule recevrait une troisième couleur.
-- **Imports** depuis PNG, fichiers binaires, `.64c`, Art Studio et Doodle.
+- **Images** en haute résolution ou multicolores, avec ligne, rectangle, ellipse, remplissage, tramage, et un choix quand une cellule recevrait trop de couleurs.
+- **Imports** depuis PNG, fichiers binaires, `.64c`, Art Studio, Doodle et Koala Painter.
 - **Exports** en source assembleur et en données binaires, à chaque enregistrement si voulu.
 {{% /feature %}}
 
@@ -94,8 +95,6 @@ menu: { main: { weight: 10 } }
 {{% feature %}}
 ## Ce qui manque {#limits}
 
-- **Éditeur de code** : pas de complétion automatique.
-- **Éditeur de bitmaps** : pas d’images multicolores.
 - **Git** : pas de récupération (pull) ni de fusion.
 - **Émulateur** : voir [ses limites](/emulator/#limits).
 {{% /feature %}}

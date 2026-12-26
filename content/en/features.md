@@ -23,6 +23,7 @@ menu: { main: { weight: 10 } }
 - **Help on hover**: what an instruction does, its flags, its modes, its bytes and cycles.
 - **Go to the definition** of a label, a constant, a macro or a BASIC line, and come back.
 - **Find and replace** in the file or in the project, with a preview.
+- **Completion** of instructions, BASIC keywords and the names of the whole project.
 - **Split view**, folding, automatic indentation.
 {{% /feature %}}
 
@@ -51,8 +52,8 @@ menu: { main: { weight: 10 } }
 
 - **Sprites**, high resolution or multicolour, with an animated preview.
 - **Fonts** of 1 to 256 characters, drawn from nothing or from the characters of the C64, with a preview of your own text.
-- **High-resolution pictures** of 320 × 200, with line, rectangle, ellipse, fill, dithering, and a choice when a cell would get a third colour.
-- **Imports** from PNG, binary files, `.64c`, Art Studio and Doodle.
+- **Pictures**, high resolution or multicolour, with line, rectangle, ellipse, fill, dithering, and a choice when a cell would get too many colours.
+- **Imports** from PNG, binary files, `.64c`, Art Studio, Doodle and Koala Painter.
 - **Exports** as assembly source and binary data, at each save if wanted.
 {{% /feature %}}
 
@@ -93,8 +94,6 @@ menu: { main: { weight: 10 } }
 {{% feature %}}
 ## What is missing {#limits}
 
-- **Code editor**: no automatic completion.
-- **Bitmap editor**: no multicolour pictures.
 - **Git**: no pull or merge.
 - **Emulator**: see [its limits](/emulator/#limits).
 {{% /feature %}}
