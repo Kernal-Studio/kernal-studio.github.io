@@ -13,7 +13,7 @@ menu: { main: { weight: 10 } }
 - **A new project**, in assembly or BASIC, starts with a small program ready to run. Any existing folder can be opened too.
 - **Its settings** follow it: machine, assembler, PAL or NTSC, SID model, disk drive.
 - **Files** are created, renamed, moved and deleted in their panel. Moving one corrects the imports of the assembler sources.
-- **Everything comes back** at the next start: tabs, split views, cursors, folded blocks.
+- **Everything comes back** at the next start: tabs, split views, cursors, folded blocks. Even unsaved changes, after a crash.
 {{% /feature %}}
 
 {{% feature shot="hover-help" caption="Help on an instruction" doc="editor" %}}

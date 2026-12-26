@@ -14,7 +14,7 @@ menu: { main: { weight: 10 } }
 - **Un nouveau projet**, en assembleur ou en BASIC, commence par un petit programme prêt à tourner. N’importe quel dossier existant s’ouvre aussi.
 - **Ses paramètres** le suivent : machine, assembleur, PAL ou NTSC, modèle de SID, lecteur de disquette.
 - **Les fichiers** se créent, se renomment, se déplacent et se suppriment dans leur panneau. Un déplacement corrige les imports des sources assembleur.
-- **Tout revient** au lancement suivant : onglets, vues découpées, curseurs, blocs repliés.
+- **Tout revient** au lancement suivant : onglets, vues découpées, curseurs, blocs repliés. Même les modifications non enregistrées, après un plantage.
 {{% /feature %}}
 
 {{% feature shot="hover-help" caption="L’aide d’une instruction" doc="editor" %}}
