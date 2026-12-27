@@ -46,7 +46,7 @@ Chaque projet se souvient de ce qui est branché.
 - **Retour en arrière** jusqu’à 10 secondes, en maintenant une touche.
 - **Dix emplacements rapides**, et des instantanés nommés, gardés avec leur image.
 - **Instantanés de VICE** (`.vsf`) du C64, en lecture et en écriture.
-- **Captures d’écran** en PNG, et vidéo en GIF animé, sans le son.
+- **Captures d’écran** en PNG, et **vidéo** avec le son en MP4, ou en GIF animé.
 {{% /feature %}}
 
 {{% feature %}}

@@ -45,7 +45,7 @@ Each project remembers what is plugged in.
 - **Rewind** by up to 10 seconds, by holding a key.
 - **Ten quick slots**, and named snapshots kept with their picture.
 - **VICE snapshots** (`.vsf`) of the C64, to read and write.
-- **Screenshots** as PNG, and video as an animated GIF, without sound.
+- **Screenshots** as PNG, and **video** with its sound as MP4, or as an animated GIF.
 {{% /feature %}}
 
 {{% feature %}}
