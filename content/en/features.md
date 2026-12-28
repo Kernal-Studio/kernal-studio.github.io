@@ -31,7 +31,7 @@ menu: { main: { weight: 10 } }
 ## Building {#building}
 
 - **F5** builds and runs, F7 only builds. Errors and warnings are underlined in the editor, with the message under the mouse.
-- **[KernalKompiler](/kernalkompiler/)**, the assembler, is included. Kick Assembler can be used for projects that need macros, loops and scripts.
+- **[KernalKompiler](/kernalkompiler/)**, the assembler, is included. Kick Assembler can be used for projects that need macros, loops and scripts, 64tass for sources in the Turbo Assembler syntax, and ACME for sources in its own; all three are installed separately.
 - **BASIC is checked** before it runs: syntax, types, missing lines, and traps such as a keyword hidden in the name of a variable.
 - **Disk, tape or cartridge**: the build can also make the D64, the TAP or, for the C64, the CRT to distribute.
 {{% /feature %}}

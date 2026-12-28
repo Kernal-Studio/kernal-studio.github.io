@@ -57,7 +57,7 @@ Chaque étape est détaillée dans [Premiers pas]({{< doc "first-steps" >}}).
 
 ## Facultatif {#optional}
 
-- **Kick Assembler** et Java, pour les projets qui l’utilisent.
+- **Kick Assembler** et Java, **64tass** ou **ACME**, pour les projets qui les utilisent.
 - **Git**, pour le panneau Git.
 
 ## Mises à jour {#updates}
