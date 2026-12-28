@@ -32,7 +32,7 @@ menu: { main: { weight: 10 } }
 ## Compilation {#building}
 
 - **F5** compile et exécute, F7 compile seulement. Les erreurs et les avertissements sont soulignés dans l’éditeur, avec le message sous la souris.
-- **[KernalKompiler](/kernalkompiler/)**, l’assembleur, est inclus. Kick Assembler reste possible pour les projets qui demandent des macros, des boucles et des scripts, et 64tass pour les sources en syntaxe Turbo Assembler ; les deux s’installent à part.
+- **[KernalKompiler](/kernalkompiler/)**, l’assembleur, est inclus. Kick Assembler reste possible pour les projets qui demandent des macros, des boucles et des scripts, 64tass pour les sources en syntaxe Turbo Assembler, et ACME pour ceux dans la sienne ; les trois s’installent à part.
 - **Le BASIC est vérifié** avant l’exécution : syntaxe, types, lignes manquantes, et pièges comme un mot-clé caché dans le nom d’une variable.
 - **Disquette, cassette ou cartouche** : la compilation peut aussi créer le D64, le TAP ou, pour le C64, le CRT à distribuer.
 {{% /feature %}}
