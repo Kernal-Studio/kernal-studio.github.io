@@ -24,7 +24,8 @@ The screen can fill the monitor, with a **CRT effect** if wanted: scanlines, cur
 
 - **1541 disk drive** that behaves like the real one, fast loaders included, and 1551 for the C16 and Plus/4. Disks in D64 and G64.
 - **Datasette** with all its keys and its counter. Tapes in TAP and T64, recording included.
-- **Cartridges** in CRT, for the C64 and C128: standard ones, Action Replay, Simons' BASIC, Ocean, Epyx FastLoad, Magic Desk, EasyFlash.
+- **Cartridges** in CRT, for the C64 and C128: standard ones, Simons' BASIC, Ocean, Epyx FastLoad, Magic Desk, EasyFlash.
+- **Freezer cartridges**, with their freeze and reset buttons: Action Replay, Retro Replay, Nordic Power, Atomic Power, Final Cartridge I and III, KCS Power, Super Snapshot V5, Freeze Frame.
 
 What a program writes is kept in a file only when you save it.
 {{% /feature %}}
@@ -65,5 +66,5 @@ A program that works in VICE and not here is a bug: [report it]({{< project >}}/
 - **C16 and Plus/4**: effects that change the display in the middle of a line are not shown.
 - **C128**: no CP/M and no 1571 drive.
 - **Disk drive**: one only, as device 8.
-- **Cartridges**: Final Cartridge, Retro Replay and similar ones are not supported.
+- **Cartridges**: a few freezers are not supported (Super Snapshot V4, Final Cartridge Plus, Expert, Magic Formel).
 {{% /feature %}}
