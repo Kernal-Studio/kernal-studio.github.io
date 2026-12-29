@@ -25,7 +25,8 @@ L’écran peut occuper tout le moniteur, avec un **effet CRT** au besoin : lign
 
 - **Lecteur 1541** qui se comporte comme le vrai, chargeurs rapides compris, et 1551 pour le C16 et le Plus/4. Disquettes en D64 et G64.
 - **Magnétophone** avec toutes ses touches et son compteur. Cassettes en TAP et T64, enregistrement compris.
-- **Cartouches** CRT, pour le C64 et le C128 : standard, Action Replay, Simons’ BASIC, Ocean, Epyx FastLoad, Magic Desk, EasyFlash.
+- **Cartouches** CRT, pour le C64 et le C128 : standard, Simons’ BASIC, Ocean, Epyx FastLoad, Magic Desk, EasyFlash.
+- **Cartouches freezer**, avec leurs boutons de gel et de réinitialisation : Action Replay, Retro Replay, Nordic Power, Atomic Power, Final Cartridge I et III, KCS Power, Super Snapshot V5, Freeze Frame.
 
 Ce qu’un programme écrit n’est gardé dans un fichier que s’il est enregistré.
 {{% /feature %}}
@@ -66,5 +67,5 @@ Un programme qui fonctionne dans VICE et pas ici est un bug : [le signaler]({{< 
 - **C16 et Plus/4** : les effets qui changent l’affichage au milieu d’une ligne ne sont pas montrés.
 - **C128** : ni CP/M, ni lecteur 1571.
 - **Lecteur de disquette** : un seul, le numéro 8.
-- **Cartouches** : Final Cartridge, Retro Replay et leurs semblables ne sont pas prises en charge.
+- **Cartouches** : quelques freezers ne sont pas pris en charge (Super Snapshot V4, Final Cartridge Plus, Expert, Magic Formel).
 {{% /feature %}}
