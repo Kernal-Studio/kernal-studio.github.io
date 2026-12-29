@@ -20,6 +20,8 @@ chmod +x kernal-studio-*.AppImage
 
 Debian 12, Ubuntu 22.04, Fedora, RHEL 9 and later. Without FUSE, add `--appimage-extract-and-run`.
 
+The first time, the AppImage offers to add itself to the applications menu, with its icon and its file types.
+
 </section>
 <section>
 
