@@ -26,6 +26,6 @@ Le KERNAL est le système contenu dans la ROM des machines Commodore. Son orthog
 
 - **Un bug, ou un manque** : [ouvrir un ticket]({{< project >}}/issues), avec le système, la version et les étapes qui y mènent. Ne jamais joindre de ROM ni de programme protégé.
 - **Une erreur dans un manuel** : les sources des manuels sont aussi [sur GitHub]({{< repo >}}).
-- **Un Mac ou un PC sous Windows** : les paquets pour ces systèmes n’ont jamais été essayés sur de vraies machines.
+- **Un PC sous Windows** : le paquet pour ce système n’a jamais été essayé sur une vraie machine.
 
 Kernal Studio est sous licence MIT.
