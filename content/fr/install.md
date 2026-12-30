@@ -44,7 +44,7 @@ Le programme n’est pas signé : après une première tentative, choisir **Ouvr
 </section>
 </div>
 
-Les paquets pour Windows et macOS n’ont pas encore été essayés sur de vraies machines. [Les retours sont bienvenus]({{< project >}}/issues).
+Le paquet pour Windows n’a pas encore été essayé sur une vraie machine. [Les retours sont bienvenus]({{< project >}}/issues).
 
 ## Premier lancement {#first-start}
 

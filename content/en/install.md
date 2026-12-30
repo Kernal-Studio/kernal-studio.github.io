@@ -43,7 +43,7 @@ The program is not signed: after a first attempt, choose **Open Anyway** in **Sy
 </section>
 </div>
 
-The Windows and macOS packages have not been tried on real machines yet. [Reports are welcome]({{< project >}}/issues).
+The Windows package has not been tried on a real machine yet. [Reports are welcome]({{< project >}}/issues).
 
 ## First start {#first-start}
 

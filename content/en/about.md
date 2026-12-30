@@ -25,6 +25,6 @@ The KERNAL is the system in the ROM of the Commodore machines. Its spelling is a
 
 - **A bug, or something missing**: [open an issue]({{< project >}}/issues), with the system, the version and the steps that lead to it. Never attach ROMs or copyrighted programs.
 - **A mistake in a manual**: the sources of the manuals are [on GitHub]({{< repo >}}) too.
-- **A Mac or a Windows computer**: the packages for these systems have never been tried on real machines.
+- **A Windows computer**: the package for this system has never been tried on a real machine.
 
 Kernal Studio is under the MIT licence.
